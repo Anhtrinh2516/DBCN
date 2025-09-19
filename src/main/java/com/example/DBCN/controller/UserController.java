@@ -15,8 +15,8 @@ public class UserController {
 
 
     @PostMapping("/users")
-    User createUser(@RequestBody UserCreationRequest r){
-        return userService.createRequest(r);
+    User createUser(@RequestBody UserCreationRequest re){
+        return userService.createRequest(re);
 
     }
 }
